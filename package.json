@@ -69,6 +69,10 @@
     "vue3-snapshot-serializer": "^2.13.4",
     "wait-on": "^9.5.1"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nwutils/nw-vue3-boilerplate.git"
+  },
   "chromium-args": "--enable-spell-checking --disable-features=ProcessPerSiteUpToMainFrameThreshold",
   "type": "module",
   "volta": {
