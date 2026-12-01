@@ -18,7 +18,7 @@
   },
   "private": true,
   "scripts": {
-    "postinstall": "npx --yes base-volta-off-of-nwjs@latest",
+    "postinstall": "npx --yes base-devengines-off-of-nwjs@latest",
     "start": "concurrently -k npm:dev:web npm:dev:desktop",
     "dev:web": "vite --port 4175",
     "dev:desktop": "wait-on -c waitOnConfig.json http-get://localhost:4175 && nw .",
@@ -75,7 +75,17 @@
   },
   "chromium-args": "--enable-spell-checking --disable-features=ProcessPerSiteUpToMainFrameThreshold",
   "type": "module",
-  "volta": {
-    "node": "26.12.1"
+  "allowScripts": {
+    "nw": true
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "26.12.1"
+    },
+    "packageManager": {
+      "name": "npm",
+      "version": "12.2.3"
+    }
   }
 }
