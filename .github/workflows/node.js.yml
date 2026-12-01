@@ -3,6 +3,9 @@
 
 name: Node.js CI
 
+env:
+  PROTO_TELEMETRY: false
+
 on:
   push:
     branches: [ "main" ]
@@ -16,7 +19,9 @@ jobs:
 
     steps:
     - uses: actions/checkout@v3
-    - uses: volta-cli/action@v4
+    - uses: moonrepo/setup-toolchain@v0
+      with:
+        auto-install: true
     - run: node -v
     - run: npm -v
     - run: npm ci
