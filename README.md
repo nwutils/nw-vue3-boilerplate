@@ -77,7 +77,7 @@ Or even directly from the template (with some slight changes to work within the 
 ## Running locally
 
 1. Download, Fork, or Clone this repo
-1. Install [Volta](https://volta.sh)
+1. Install [Proto](https://github.com/TheJaredWilcurt/blog/discussions/41)
    * It will handle using the correct Node version based on the `package.json`
 1. Run `npm install`
 1. Run `npm start`
@@ -137,7 +137,7 @@ I set up Pinia in this project to save you time (and because it's amazing). If y
 ## Updating to newer NW.js versions
 
 1. When updating the version of NW.js devDependency, also update these:
-   * `package.json` version, build:run, devDeps, volta
+   * `package.json` version, build:run, devDeps, devEngines
    * `package.nw.json` version
    * `build.target` in `vite.config.js`
    * Update the Chromium/Node version numbers at the top of the README
