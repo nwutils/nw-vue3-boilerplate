@@ -1,6 +1,6 @@
 {
   "name": "your-app-name",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "main": "http://localhost:4185",
   "node-remote": "http://localhost:4185",
   "node-main": "server.cjs",

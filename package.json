@@ -5,7 +5,7 @@
     "To turn spell checking off, remove it from the chromium-args in this file"
   ],
   "name": "your-app-name",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "main": "http://localhost:4175",
   "node-remote": "http://localhost:4175",
   "node-main": "",
@@ -26,7 +26,7 @@
     "build:clean": "rimraf ./dist-vue ./dist",
     "build:vue": "vite build",
     "build:nw": "node ./scripts/build.js",
-    "build:run": "./dist/your-app-name-2.1.0/your-app-name",
+    "build:run": "./dist/your-app-name-2.1.1/your-app-name",
     "regression": "rm -r -f node_modules && npm install && npm run lint && npm test && npm run build && npm run build:run",
     "lint": "eslint --ext .js,.vue src tests scripts",
     "fix": "npm run lint -- --fix",

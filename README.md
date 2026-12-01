@@ -19,8 +19,8 @@ Run `npm run build` and you're ready to ship/deploy: Web App, Windows Installer,
 
 * **Vue 3** - Frontend framework
 * **NW.js** - Desktop App runtime environment
-  * Chromium 154
-  * Node.js 26.7.0
+  * Chromium 158
+  * Node.js 26.12.1
 * **Vue-DevTools** - Official Vite plugin
   * **Vue-Dev-Tools-Accessibility** - Accessibility plugin for Vue-DevTools
 * **Vite** - Dev Server/Bundler/App build tool
